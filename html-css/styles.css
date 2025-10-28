@@ -366,7 +366,7 @@ main>section:nth-child(2)>h2 {
   border: 1px solid rgba(255, 255, 255, .3);
   border-radius: 1rem;
   
-  article {
+  .job-listing-card {
     background: none;
     box-shadow: none;
     border-radius: 0;
@@ -388,6 +388,10 @@ main>section:nth-child(2)>h2 {
 
     &:last-child {
       border-bottom: none;
+    }
+
+    &.is-hidden {
+      display: none;
     }
   }
 }

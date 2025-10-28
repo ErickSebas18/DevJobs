@@ -7,7 +7,8 @@
   <meta name="description" content="Listado con empleos y filtros para encontrar el trabajo de tus sueños.">
 
   <link rel="stylesheet" href="./styles.css" />
-  <script async src="./script.js"></script>
+  <script type="module" src="./scripts.js"></script>
+
 </head>
 
 <body>
@@ -24,12 +25,16 @@
     <nav>
       <a href="./index.html">
         Inicio
-      </a> 
+      </a>
       <a href="">Empleos</a>
     </nav>
 
     <div>
-      <a href="">Publicar un empleo</a>
+      <devjobs-avatar 
+      service="" 
+      username="" 
+      size="">
+      </devjobs-avatar>
       <a href="">Iniciar sesión</a>
     </div>
   </header>
@@ -87,7 +92,7 @@
 
       <div class="jobs-listings">
         <!--Agregar los trabajos dinamicamente-->
-        
+
       </div>
 
       <nav class="pagination">
